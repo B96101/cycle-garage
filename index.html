@@ -1,108 +1,12 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Cycle Garage</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style
-/* WhatsApp Floating Button */
+    <title>Cycle Garage | Bicycle Repairing Center</title>
 
-.whatsapp {
-    position: fixed;
-    bottom: 25px;
-    right: 20px;
-    background: #25D366;
-    color: white;
-    padding: 15px 22px;
-    border-radius: 30px;
-    text-decoration: none;
-    font-weight: bold;
-    box-shadow: 0 3px 10px #999;
-    z-index: 1000;
-}
-
-.whatsapp:hover {
-    background: #128C7E;
-}
-
-/* Gallery Design */
-
-.gallery {
-    padding: 60px 20px;
-    text-align: center;
-    background: #f4f7f4;
-}
-
-.gallery h2 {
-    color: #12372a;
-    font-size: 32px;
-    margin-bottom: 15px;
-}
-
-.gallery p {
-    margin-bottom: 30px;
-}
-
-.gallery-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-    max-width: 900px;
-    margin: auto;
-}
-
-.gallery-item {
-    background: white;
-    padding: 15px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px #ccc;
-}
-
-.gallery-item img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.gallery-item h3 {
-    color: #12372a;
-    margin-top: 15px;
-}
-
-/* Mobile Gallery */
-
-@media(max-width: 600px) {
-    .gallery-container {
-        grid-template-columns: 1fr;
-    }
-}
->
-/* Cycle Service Images */
-
-.service img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 15px;
-}
-
-/* Home Background Image */
-
-.home {
-    background:
-    linear-gradient(rgba(0,0,0,0.55),
-                    rgba(0,0,0,0.55)),
-    url("https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=1200");
-
-    background-size: cover;
-    background-position: center;
-    color: white;
-    text-align: center;
-    padding: 110px 20px;
-}
-
+    <style>
         * {
             margin: 0;
             padding: 0;
@@ -113,25 +17,23 @@
             scroll-behavior: smooth;
         }
 
-        
-<a href="https://wa.me/91XXXXXXXXXX"
-   class="whatsapp"
-   target="_blank">
-   WhatsApp Us
-</a>
-body {
+        body {
             font-family: Arial, sans-serif;
             background: #f4f7f4;
             color: #333;
+            line-height: 1.6;
         }
+
+        /* Navigation */
 
         nav {
             background: #12372a;
-            padding: 20px;
+            padding: 18px 25px;
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
+            gap: 15px;
         }
 
         nav h2 {
@@ -144,21 +46,33 @@ body {
             margin: 8px;
         }
 
+        nav a:hover {
+            color: #ffc107;
+        }
+
+        /* Home */
+
         .home {
-            background: #1b5e40;
+            background:
+                linear-gradient(rgba(0,0,0,0.55),
+                rgba(0,0,0,0.55)),
+                url("https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=1200");
+
+            background-size: cover;
+            background-position: center;
             color: white;
             text-align: center;
-            padding: 90px 20px;
+            padding: 110px 20px;
         }
 
         .home h1 {
             font-size: 38px;
-            margin-bottom: 20px;
+            margin-bottom: 15px;
         }
 
         .home p {
-            margin-bottom: 25px;
             font-size: 18px;
+            margin-bottom: 25px;
         }
 
         .btn {
@@ -167,17 +81,29 @@ body {
             color: black;
             padding: 14px 25px;
             text-decoration: none;
-            border-radius: 5px;
+            border-radius: 6px;
+            font-weight: bold;
         }
 
-        .about, .services {
+        /* About */
+
+        .about {
             text-align: center;
-            padding: 50px 20px;
+            padding: 55px 20px;
+            background: white;
         }
 
-        .about h2, .services h2 {
+        .about h2,
+        .services h2 {
             color: #12372a;
-            margin-bottom: 25px;
+            margin-bottom: 20px;
+        }
+
+        /* Services */
+
+        .services {
+            text-align: center;
+            padding: 55px 20px;
         }
 
         .service-container {
@@ -190,36 +116,42 @@ body {
         .service {
             background: white;
             width: 220px;
-            padding: 25px;
-            border-radius: 10px;
+            padding: 20px;
+            border-radius: 12px;
             box-shadow: 0 3px 10px #ccc;
+        }
+
+        .service img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 12px;
         }
 
         .service h3 {
             color: #1b5e40;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
         }
 
-        .service p {
-            line-height: 1.5;
-        }
+        /* Booking */
 
         .booking {
             background: #eaf2ec;
-            padding: 50px 20px;
+            padding: 55px 20px;
             text-align: center;
         }
 
         .booking h2 {
             color: #12372a;
-            margin-bottom: 20px;
+            margin-bottom: 10px;
         }
 
         .booking form {
             max-width: 450px;
             margin: 25px auto;
             background: white;
-            padding: 30px;
+            padding: 25px;
             border-radius: 12px;
             box-shadow: 0 3px 12px #ccc;
         }
@@ -246,317 +178,259 @@ body {
             cursor: pointer;
         }
 
-        .contact {
-            background: #e1eee5;
-            text-align: center;
-            padding: 40px 20px;
+        .booking button:hover {
+            background: #106b35;
         }
 
-        footer {
+        /* Gallery */
+
+        .gallery {
+            padding: 55px 20px;
+            text-align: center;
+            background: #f4f7f4;
+        }
+
+        .gallery h2 {
+            color: #12372a;
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .gallery > p {
+            margin-bottom: 25px;
+        }
+
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .gallery-item {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .gallery-item img {
+            display: block;
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .gallery-item h3 {
+            color: #12372a;
+            margin-top: 12px;
+        }
+
+        /* Customer Reviews */
+
+        .reviews {
+            padding: 55px 20px;
+            text-align: center;
+            background: #eaf2ec;
+        }
+
+        .reviews h2 {
+            color: #12372a;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .review-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 950px;
+            margin: auto;
+        }
+
+        .review-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .review-card h3 {
+            color: #12372a;
+            margin-bottom: 10px;
+        }
+
+        .stars {
+            color: #e5a900;
+            margin-bottom: 10px;
+        }
+
+        /* Contact */
+
+        .contact {
+            background: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .contact h2 {
+            color: #12372a;
+            margin-bottom: 15px;
+        }
+
+        .contact p {
+            margin: 10px 0;
+        }
+
+        .call-button,
+        .whatsapp-button {
+            display: inline-block;
+            padding: 13px 24px;
+            margin: 10px;
+            border-radius: 8px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .call-button {
+            background: #168b45;
+        }
+
+        .whatsapp-button {
+            background: #25D366;
+        }
+
+        /* Footer */
+
+        .footer {
             background: #12372a;
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 35px 20px;
         }
 
-        @media(max-width: 600px) {
+        .footer h2 {
+            margin-bottom: 12px;
+        }
+
+        .footer-links {
+            margin: 20px 0;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+            display: inline-block;
+        }
+
+        .footer-links a:hover {
+            color: #ffc107;
+        }
+
+        .footer hr {
+            border: 1px solid #456b5a;
+            margin: 20px 0;
+        }
+
+        /* Floating WhatsApp Button */
+
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 18px;
+            background: #25D366;
+            color: white;
+            padding: 13px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 3px 10px #999;
+            z-index: 1000;
+        }
+
+        .whatsapp:hover {
+            background: #128C7E;
+        }
+
+        /* Mobile Responsive */
+
+        @media (max-width: 600px) {
+
             nav {
                 flex-direction: column;
-                gap: 15px;
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .home {
+                padding: 75px 15px;
             }
 
             .home h1 {
                 font-size: 28px;
             }
 
+            .home p {
+                font-size: 16px;
+            }
+
             .service {
                 width: 100%;
                 max-width: 320px;
             }
+
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-item img {
+                height: 210px;
+            }
+
+            .review-container {
+                grid-template-columns: 1fr;
+            }
+
+            .booking form {
+                padding: 20px;
+            }
         }
-    
-/* Gallery Section Fix */
-
-.gallery {
-    padding: 50px 20px;
-    text-align: center;
-    background: #f4f7f4;
-}
-
-.gallery h2 {
-    font-size: 32px;
-    color: #12372a;
-    margin-bottom: 15px;
-}
-
-.gallery-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    max-width: 900px;
-    margin: 30px auto;
-}
-
-.gallery-item {
-    background: white;
-    padding: 15px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px #ccc;
-}
-
-.gallery-item img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.gallery-item h3 {
-    color: #12372a;
-    margin-top: 12px;
-}
-
-@media(max-width: 600px) {
-    .gallery-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Gallery Design Fix */
-
-.gallery {
-    display: block;
-    width: 100%;
-    padding: 50px 20px;
-    text-align: center;
-    background: #f4f7f4;
-}
-
-.gallery h2 {
-    color: #12372a;
-    font-size: 32px;
-    margin-bottom: 15px;
-}
-
-.gallery p {
-    margin-bottom: 25px;
-}
-
-.gallery-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    max-width: 900px;
-    margin: auto;
-}
-
-.gallery-item {
-    background: white;
-    padding: 15px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px #ccc;
-}
-
-.gallery-item img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.gallery-item h3 {
-    color: #12372a;
-    margin-top: 12px;
-}
-
-@media(max-width: 600px) {
-    .gallery-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Gallery Final CSS Fix */
-
-.gallery {
-    display: block;
-    width: 100%;
-    padding: 40px 20px;
-    text-align: center;
-    background: #f4f7f4;
-}
-
-.gallery h2 {
-    color: #12372a;
-    font-family: Arial, sans-serif;
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-
-.gallery p {
-    font-family: Arial, sans-serif;
-    margin-bottom: 25px;
-}
-
-.gallery-container {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-    width: 100%;
-    max-width: 900px;
-    margin: 0 auto;
-}
-
-.gallery-item {
-    width: 100%;
-    background: white;
-    padding: 15px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px #ccc;
-}
-
-.gallery-item img {
-    display: block;
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.gallery-item h3 {
-    font-family: Arial, sans-serif;
-    color: #12372a;
-    margin-top: 12px;
-}
-
-@media (max-width: 600px) {
-    .gallery-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Customer Reviews */
-
-.reviews {
-    padding: 50px 20px;
-    text-align: center;
-    background: #eaf2ec;
-}
-
-.reviews h2 {
-    color: #12372a;
-    font-size: 30px;
-    margin-bottom: 30px;
-}
-
-.review-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    max-width: 950px;
-    margin: auto;
-}
-
-.review-card {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px #ccc;
-}
-
-.review-card h3 {
-    color: #12372a;
-    margin-bottom: 12px;
-}
-
-.review-card p {
-    margin-bottom: 12px;
-    line-height: 1.5;
-}
-
-@media(max-width: 600px) {
-    .review-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Professional Footer */
-
-.footer {
-    background: #12372a;
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
-}
-
-.footer h2 {
-    margin-bottom: 15px;
-}
-
-.footer p {
-    margin: 15px 0;
-    line-height: 1.6;
-}
-
-.footer-links {
-    margin: 25px 0;
-}
-
-.footer-links a {
-    color: white;
-    text-decoration: none;
-    margin: 8px;
-    display: inline-block;
-}
-
-.footer-links a:hover {
-    color: #ffc107;
-}
-
-.footer hr {
-    border: 1px solid #456b5a;
-    margin: 20px 0;
-}
-
-.call-button,
-.whatsapp-button {
-    display: inline-block;
-    padding: 14px 25px;
-    margin: 10px;
-    border-radius: 8px;
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.call-button {
-    background: #168b45;
-}
-
-.whatsapp-button {
-    background: #25D366;
-}
-</style>
+    </style>
 </head>
 
 <body>
 
-   <nav>
-    <h2>🚲 Cycle Garage</h2>
+    <!-- Navigation -->
 
-    <div>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#contact">Contact</a>
-    </div>
-</nav>
+    <nav>
+        <h2>🚲 Cycle Garage</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Home -->
 
     <section class="home" id="home">
         <h1>Welcome to Cycle Garage</h1>
         <p>Your Trusted Bicycle Repairing Center</p>
         <a href="#services" class="btn">Our Services</a>
     </section>
+
+    <!-- About -->
 
     <section class="about" id="about">
         <h2>About Our Garage</h2>
@@ -565,47 +439,48 @@ body {
             repairing services with experienced mechanics.
         </p>
     </section>
-<section class="services" id="services">
 
-    <h2>Our Services</h2>
+    <!-- Services -->
 
-    <div class="service-container">
+    <section class="services" id="services">
+        <h2>Our Services</h2>
 
-        <div class="service">
-            <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=500" alt="Full Servicing">
-            <h3>Full Servicing</h3>
-            <p>Complete bicycle maintenance.</p>
+        <div class="service-container">
+
+            <div class="service">
+                <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=500" alt="Bicycle servicing">
+                <h3>Full Servicing</h3>
+                <p>Complete bicycle maintenance.</p>
+            </div>
+
+            <div class="service">
+                <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?w=500" alt="Bicycle repair">
+                <h3>Puncture Repair</h3>
+                <p>Quick and reliable puncture repair.</p>
+            </div>
+
+            <div class="service">
+                <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=500" alt="Brake repair">
+                <h3>Brake Repair</h3>
+                <p>Brake checking and adjustment.</p>
+            </div>
+
+            <div class="service">
+                <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?w=500" alt="Chain repair">
+                <h3>Chain Repair</h3>
+                <p>Chain repair and oiling.</p>
+            </div>
+
+            <div class="service">
+                <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=500" alt="Tyre change">
+                <h3>Tyre & Tube Change</h3>
+                <p>Tyre and tube replacement.</p>
+            </div>
+
         </div>
+    </section>
 
-        <div class="service">
-            <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?w=500" alt="Puncture Repair">
-            <h3>Puncture Repair</h3>
-            <p>Quick and reliable puncture repair.</p>
-        </div>
-
-        <div class="service">
-            <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=500" alt="Brake Repair">
-            <h3>Brake Repair</h3>
-            <p>Brake checking and adjustment.</p>
-        </div>
-
-        <div class="service">
-            <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?w=500" alt="Chain Repair">
-            <h3>Chain Repair</h3>
-            <p>Chain repair and oiling.</p>
-        </div>
-
-        <div class="service">
-            <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=500" alt="Tyre Change">
-            <h3>Tyre & Tube Change</h3>
-            <p>Tyre and tube replacement.</p>
-        </div>
-
-    </div>
-
-</section>
-
-
+    <!-- Booking -->
 
     <section class="booking" id="booking">
         <h2>Book Your Cycle Service</h2>
@@ -635,106 +510,123 @@ body {
 
         </form>
     </section>
-<!-- Photo Gallery -->
 
+    <!-- Gallery -->
 
+    <section class="gallery" id="gallery">
 
-<section class="gallery" id="gallery">
+        <h2>Our Gallery</h2>
+        <p>Take a Look at Our Bicycle Workshop</p>
 
-    <h2>Our Gallery</h2>
+        <div class="gallery-container">
 
-    <p>Take a Look at Our Bicycle Workshop</p>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=600" alt="Our bicycles">
+                <h3>Our Bicycles</h3>
+            </div>
 
-    <div class="gallery-container">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?w=600" alt="Bicycle workshop">
+                <h3>Bicycle Workshop</h3>
+            </div>
 
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=600" alt="Bicycle">
-            <h3>Our Bicycles</h3>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=600" alt="Cycle maintenance">
+                <h3>Cycle Maintenance</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?w=600" alt="Bicycle repair work">
+                <h3>Our Repair Work</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+
+    <section class="reviews" id="reviews">
+
+        <h2>Customer Reviews</h2>
+
+        <div class="review-container">
+
+            <div class="review-card">
+                <h3>Customer 1</h3>
+                <p class="stars">⭐⭐⭐⭐⭐</p>
+                <p>Good bicycle servicing and friendly service.</p>
+            </div>
+
+            <div class="review-card">
+                <h3>Customer 2</h3>
+                <p class="stars">⭐⭐⭐⭐⭐</p>
+                <p>Quick and reliable puncture repair.</p>
+            </div>
+
+            <div class="review-card">
+                <h3>Customer 3</h3>
+                <p class="stars">⭐⭐⭐⭐⭐</p>
+                <p>Affordable price and good maintenance.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>📞 Phone: +91 96357 60562</p>
+
+        <p>📍 Golar, Keshpur, Paschim Medinipur, West Bengal</p>
+
+        <a href="tel:+919635760562" class="call-button">
+            Call Now
+        </a>
+
+        <a href="https://wa.me/919635760562"
+           class="whatsapp-button"
+           target="_blank"
+           rel="noopener">
+            WhatsApp Us
+        </a>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <h2>🚲 Cycle Garage</h2>
+
+        <p>Your Trusted Bicycle Repairing Center</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
         </div>
 
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?w=600" alt="Bicycle">
-            <h3>Bicycle Workshop</h3>
-        </div>
+        <hr>
 
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=600" alt="Maintenance">
-            <h3>Cycle Maintenance</h3>
-        </div>
+        <p>© 2026 Cycle Garage. All Rights Reserved.</p>
 
-        <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?w=600" alt="Repair">
-            <h3>Our Repair Work</h3>
-        </div>
+    </footer>
 
-    </div>
+    <!-- Floating WhatsApp Button -->
 
-</section>
-  
-<section class="reviews" id="reviews">
+    <a href="https://wa.me/919635760562"
+       class="whatsapp"
+       target="_blank"
+       rel="noopener">
+        WhatsApp Us
+    </a>
 
-    <h2>Customer Reviews</h2>
-
-    <div class="review-container">
-
-        <div class="review-card">
-            <h3>Customer 1</h3>
-            <p>⭐⭐⭐⭐⭐</p>
-            <p>Good bicycle servicing and friendly service.</p>
-        </div>
-
-        <div class="review-card">
-            <h3>Customer 2</h3>
-            <p>⭐⭐⭐⭐⭐</p>
-            <p>Quick and reliable puncture repair.</p>
-        </div>
-
-        <div class="review-card">
-            <h3>Customer 3</h3>
-            <p>⭐⭐⭐⭐⭐</p>
-            <p>Affordable price and good maintenance.</p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<footer class="footer">
-
-    <h2>🚲 Cycle Garage</h2>
-
-    <p>Your Trusted Bicycle Repairing Center</p>
-
-    <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#gallery">Gallery</a>
-<p>📞 Phone: +91 96357 60562</p>
-
-<a href="tel:+919635760562"
-   class="call-button">
-   Call Now
-</a>
-
-let garageNumber = "919635760562";
-   class="whatsapp-button"
-   target="_blank">
-   WhatsApp Us
-</a>
-
-        <a href="#contact">Contact</a>
-    </div>
-
-    <p>Golar, Keshpur, Paschim Medinipur, West Bengal</p>
-
-    <hr>
-
-    <p>© 2026 Cycle Garage. All Rights Reserved.</p>
-
-</footer>
-
+    <!-- Booking Form JavaScript -->
 
     <script>
         document.getElementById("bookingForm")
@@ -747,17 +639,17 @@ let garageNumber = "919635760562";
             let service = document.getElementById("service").value;
             let message = document.getElementById("message").value;
 
-            // Replace with your actual WhatsApp number
-            let garageNumber = "let garageNumber = "919635760562";
+            let garageNumber = "919635760562";
 
-            let text = "Cycle Garage Booking\n" +
+            let bookingText =
+                "Cycle Garage Booking\n" +
                 "Name: " + name + "\n" +
                 "Phone: " + phone + "\n" +
                 "Service: " + service + "\n" +
                 "Message: " + message;
 
             let url = "https://wa.me/" + garageNumber +
-                "?text=" + encodeURIComponent(text);
+                "?text=" + encodeURIComponent(bookingText);
 
             window.open(url, "_blank");
 
